@@ -1,5 +1,4 @@
 # Ex.No:1(A) CLASS & OBJECTS
-
 ## AIM:
 To create a class named 'Student' with String variable 'name' and String variable 'address'.
 
@@ -17,25 +16,26 @@ To create a class named 'Student' with String variable 'name' and String variabl
 
 
 ## PROGRAM:
- ```
-/*
-Program to implement a class & objects using Java
-Developed by: 
-RegisterNumber:  
-*/
+
+```
+class Student
+{
+    String name;
+    String address;
+}
+public class Main
+{
+    public static void main(String[] args)
+   {
+        Student obj= new Student();        
+        obj.name="John";
+        obj.address="Chennai";
+        System.out.println(obj.name+" "+obj.address);
+    }
+}
 ```
 
-## Sourcecode.java:
-
-
-
-
-
-
-
 ## OUTPUT:
-
-
-
+![image](https://github.com/user-attachments/assets/4eeffebe-7759-467e-bf87-ccd21a978cdf)
 ## RESULT:
 Thus, the class named 'Student' with String variable 'name' and String variable 'address' was created successfully.
